@@ -19,7 +19,7 @@ Downloads of Kstonebase Desktop, the app of [Kstonebase](https://kstonebase.com)
 
    The signature must be good, and the primary key fingerprint must be:
 
-   `D618 7942 5A47 A2A6 B4D9 32D6 4564 77C2 5083 9873`
+   `8315 0E17 EE83 B33F B302 C735 95E5 D435 B0B9 EB5F`
 
 3. Install it:
 
